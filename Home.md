@@ -7,5 +7,5 @@ IdOS está pensado para responder a eventos. Cada tipo de evento será capturado
 * [Proteus](https://github.com/bernardoyla/idos/wiki/Proteus)
 # Modelo de programación 
 * [Estructura de directorios](https://github.com/bernardoyla/idos/wiki/Estructura-de-directorios)
-* Ejecución de tareas
-* Timers
+* [Ejecución de tareas](https://github.com/bernardoyla/idos/wiki/Ejecuci%C3%B3n-de-tareas)
+* [Timer](https://github.com/bernardoyla/idos/wiki/timer)
