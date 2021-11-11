@@ -4,5 +4,8 @@ IdOS está pensado para responder a eventos. Cada tipo de evento será capturado
 # Setting up 
 * [vscode](https://github.com/bernardoyla/idos/wiki/vscode)
 # Simular
-Para la simulación en windows he probado con el Proteus. En Macos X se ha probado con simavr. Este será el comando completo para sinmular un Arduino Nano compilado en PlatforIO: simavr -m atmega328p -f 16000000 ~/Documents/PlatformIO/Projects/idOS/.pio/build/nanoatmega328new/firmware.elf Supongo que en Linux funciones de la misma forma que en Macos X.
-# Documentación
+* [Proteus](https://github.com/bernardoyla/idos/wiki/Proteus)
+# Modelo de programación 
+* E[Estructura de directorios](https://github.com/bernardoyla/idos/wiki/Estructura-de-directorios)
+* Ejecución de tareas
+* Timers
